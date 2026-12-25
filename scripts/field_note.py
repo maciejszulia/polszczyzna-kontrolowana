@@ -117,7 +117,8 @@ def kind(answer):
 
 
 def trial_summary(model):
-    """Shares of correct / asked / wrong decisions and tokens per call, ordinary Polish against PK."""
+    """Shares of correct / asked / wrong decisions and tokens per call: ordinary Polish, ordinary Polish that
+    names the reading ("plain", only in runs that asked it) and PK."""
     path = os.path.join(ROOT, "results", f"trial_{model}.jsonl")
     if not os.path.exists(path):
         return None
@@ -126,7 +127,8 @@ def trial_summary(model):
         for r in map(json.loads, fh):
             recs[r["pid"]].append(r)
     out = {}
-    for label, variant_of in (("ordinary", lambda intent: "nat"), ("pk", lambda intent: f"pk{intent}")):
+    for label, variant_of in (("ordinary", lambda intent: "nat"), ("plain", lambda intent: f"plain{intent}"),
+                              ("pk", lambda intent: f"pk{intent}")):
         tally, tokens_in, tokens_out = Counter(), [], []
         for it in load_items():
             for intent, key in ((1, it["gray1"]), (2, OPPOSITE[it["gray1"]])):   # the author means reading 1 or reading 2
@@ -136,9 +138,11 @@ def trial_summary(model):
                     tokens_in.append(r["in_tokens"])
                     tokens_out.append(r["out_tokens"])
         n = sum(tally.values())
+        if not n and label == "plain":
+            continue
         out[label] = {"n": n, "ok": tally["ok"] / n, "ask": tally["ask"] / n, "wrong": tally["wrong"] / n,
                       "in_mean": statistics.mean(tokens_in), "out_mean": statistics.mean(tokens_out)}
-    for label in ("ordinary", "pk"):          # tokens until a correct decision: a question back or an error costs one more call in PK
+    for label in out:                         # tokens until a correct decision: a question back or an error costs one more call in PK
         v, pk = out[label], out["pk"]
         v["tokens_to_correct"] = (v["in_mean"] + v["out_mean"]) + (v["ask"] + v["wrong"]) * (pk["in_mean"] + pk["out_mean"])
     return out
@@ -269,8 +273,9 @@ bo tekst agenta ma 1 odczytanie `[relacja: autor, {day}]`.
 
 ### Czy PK oszczędza tokeny
 
-Wynik pomiaru: przy zleceniu niejednoznacznym PK oszczędza tokeny. Przy zleceniu o 1 odczytaniu
-PK kosztuje tokeny.
+Wynik pomiaru: tekst w PK oszczędza tokeny wobec zdania niejednoznacznego. Oszczędność daje
+dopisana informacja, a nie reguły PK: patrz sekcja „Reguły PK czy dopisana informacja”.
+Przy zleceniu o 1 odczytaniu PK kosztuje tokeny.
 
 Pomiar używa 44 par zdań z pracy badawczej (`data/items.csv`). Zdanie zwykłe ma 2 odczytania.
 Zdanie PK ma 1 odczytanie. Model dostaje tekst i sytuację, w której 2 odczytania dają różne

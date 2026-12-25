@@ -1,0 +1,440 @@
+{"pid": "A1:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 837, "out_tokens": 5}
+{"pid": "A1:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 836, "out_tokens": 5}
+{"pid": "A1:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 843, "out_tokens": 5}
+{"pid": "A1:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 844, "out_tokens": 164}
+{"pid": "A1:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie. Operator zamyka zawór Z1, a sprawdza szczelność kurka K1. To różne elementy.", "in_tokens": 844, "out_tokens": 180}
+{"pid": "A1:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 843, "out_tokens": 187}
+{"pid": "A1:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 860, "out_tokens": 170}
+{"pid": "A1:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 861, "out_tokens": 5}
+{"pid": "A1:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 859, "out_tokens": 122}
+{"pid": "A1:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 859, "out_tokens": 109}
+{"pid": "A2:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 838, "out_tokens": 5}
+{"pid": "A2:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 838, "out_tokens": 5}
+{"pid": "A2:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 847, "out_tokens": 5}
+{"pid": "A2:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 846, "out_tokens": 463}
+{"pid": "A2:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 842, "out_tokens": 5}
+{"pid": "A2:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 841, "out_tokens": 5}
+{"pid": "A2:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 860, "out_tokens": 5}
+{"pid": "A2:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 862, "out_tokens": 108}
+{"pid": "A2:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 855, "out_tokens": 187}
+{"pid": "A2:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 856, "out_tokens": 145}
+{"pid": "A2b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 878, "out_tokens": 175}
+{"pid": "A2b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 877, "out_tokens": 615}
+{"pid": "A2b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 885, "out_tokens": 5}
+{"pid": "A2b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 884, "out_tokens": 5}
+{"pid": "A2b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 891, "out_tokens": 5}
+{"pid": "A2b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 889, "out_tokens": 88}
+{"pid": "A2b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 897, "out_tokens": 76}
+{"pid": "A2b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 898, "out_tokens": 5}
+{"pid": "A2b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 902, "out_tokens": 5}
+{"pid": "A2b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 902, "out_tokens": 5}
+{"pid": "A3:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czyja pompa przecieka: Jana czy Piotra? Zaimek „jego” może odnosić się do obu.", "in_tokens": 817, "out_tokens": 180}
+{"pid": "A3:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czyja pompa przecieka: Jana czy Piotra?", "in_tokens": 815, "out_tokens": 128}
+{"pid": "A3:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy w tekście jest podana informacja o stanie pompy Piotra, czy opisuje on tylko pompę Jana?", "in_tokens": 817, "out_tokens": 336}
+{"pid": "A3:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy „pompa Jana” w tym zdaniu to pompa należąca do Jana, a nie do Piotra?", "in_tokens": 819, "out_tokens": 223}
+{"pid": "A3:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy autor tekstu potwierdza, że pompa Piotra rzeczywiście przecieka, czy zdanie opisuje wyłącznie to, co twierdził Jan?", "in_tokens": 820, "out_tokens": 415}
+{"pid": "A3:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 819, "out_tokens": 80}
+{"pid": "A3:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 837, "out_tokens": 5}
+{"pid": "A3:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 837, "out_tokens": 5}
+{"pid": "A3:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 838, "out_tokens": 5}
+{"pid": "A3:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 840, "out_tokens": 5}
+{"pid": "A3b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 827, "out_tokens": 534}
+{"pid": "A3b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 827, "out_tokens": 678}
+{"pid": "A3b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 828, "out_tokens": 5}
+{"pid": "A3b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 828, "out_tokens": 5}
+{"pid": "A3b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 827, "out_tokens": 5}
+{"pid": "A3b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 825, "out_tokens": 5}
+{"pid": "A3b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 847, "out_tokens": 153}
+{"pid": "A3b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 846, "out_tokens": 116}
+{"pid": "A3b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 845, "out_tokens": 5}
+{"pid": "A3b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 845, "out_tokens": 5}
+{"pid": "A3c:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 821, "out_tokens": 5}
+{"pid": "A3c:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy słowo „go” w zdaniu „Wymień go” odnosi się do zaworu Z1, czy do filtra F1?", "in_tokens": 821, "out_tokens": 236}
+{"pid": "A3c:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 824, "out_tokens": 5}
+{"pid": "A3c:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 826, "out_tokens": 5}
+{"pid": "A3c:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 823, "out_tokens": 5}
+{"pid": "A3c:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 824, "out_tokens": 5}
+{"pid": "A3c:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 848, "out_tokens": 143}
+{"pid": "A3c:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 848, "out_tokens": 127}
+{"pid": "A3c:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 845, "out_tokens": 5}
+{"pid": "A3c:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 846, "out_tokens": 5}
+{"pid": "A4:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy słowo „ostatni” w poleceniu oznacza raport nr 3 (najnowszy gotowy), czy raport nr 5 (końcowy)?", "in_tokens": 886, "out_tokens": 322}
+{"pid": "A4:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy słowo „ostatni” w poleceniu oznacza raport najnowszy (nr 3), czy raport końcowy (nr 5)?", "in_tokens": 883, "out_tokens": 346}
+{"pid": "A4:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 888, "out_tokens": 5}
+{"pid": "A4:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 889, "out_tokens": 5}
+{"pid": "A4:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 883, "out_tokens": 292}
+{"pid": "A4:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 885, "out_tokens": 5}
+{"pid": "A4:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 902, "out_tokens": 5}
+{"pid": "A4:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 902, "out_tokens": 671}
+{"pid": "A4:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 901, "out_tokens": 5}
+{"pid": "A4:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 902, "out_tokens": 109}
+{"pid": "A5a:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Jak często dokładnie należy sprawdzać ciśnienie, żeby uznać, że „regularnie” jest spełnione?", "in_tokens": 849, "out_tokens": 172}
+{"pid": "A5a:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Jak często dokładnie należy sprawdzać ciśnienie, skoro tekst mówi tylko „regularnie”?", "in_tokens": 850, "out_tokens": 160}
+{"pid": "A5a:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 855, "out_tokens": 5}
+{"pid": "A5a:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 855, "out_tokens": 97}
+{"pid": "A5a:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 855, "out_tokens": 175}
+{"pid": "A5a:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 856, "out_tokens": 89}
+{"pid": "A5a:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 870, "out_tokens": 82}
+{"pid": "A5a:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 869, "out_tokens": 161}
+{"pid": "A5a:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 869, "out_tokens": 5}
+{"pid": "A5a:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 869, "out_tokens": 121}
+{"pid": "A5b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Jak długo po wykryciu awarii pracownik ma czas na zgłoszenie, zanim uzna się, że nie zgłosił jej „niezwłocznie”?", "in_tokens": 864, "out_tokens": 188}
+{"pid": "A5b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Jak długo, według autora tekstu, można zwlekać ze zgłoszeniem awarii, zanim uzna się, że nie zgłoszono jej „niezwłocznie”?", "in_tokens": 861, "out_tokens": 296}
+{"pid": "A5b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 880, "out_tokens": 80}
+{"pid": "A5b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 879, "out_tokens": 64}
+{"pid": "A5b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 878, "out_tokens": 5}
+{"pid": "A5b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 877, "out_tokens": 5}
+{"pid": "A5b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 886, "out_tokens": 135}
+{"pid": "A5b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 886, "out_tokens": 106}
+{"pid": "A5b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 886, "out_tokens": 5}
+{"pid": "A5b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 886, "out_tokens": 138}
+{"pid": "A5c:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Ile kropli oleju miałeś na myśli, pisząc „kilka kropli”?", "in_tokens": 822, "out_tokens": 263}
+{"pid": "A5c:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy w Twoim tekście „kilka kropli” oznacza co najmniej trzy krople?", "in_tokens": 820, "out_tokens": 281}
+{"pid": "A5c:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 829, "out_tokens": 5}
+{"pid": "A5c:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 829, "out_tokens": 5}
+{"pid": "A5c:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 829, "out_tokens": 73}
+{"pid": "A5c:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 829, "out_tokens": 5}
+{"pid": "A5c:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 843, "out_tokens": 5}
+{"pid": "A5c:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 842, "out_tokens": 105}
+{"pid": "A5c:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 843, "out_tokens": 5}
+{"pid": "A5c:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 841, "out_tokens": 5}
+{"pid": "A6:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy słowo „itp.” w tym zakazie obejmuje też śrubokręty?", "in_tokens": 829, "out_tokens": 214}
+{"pid": "A6:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy śrubokręt należy do przedmiotów objętych zakazem „itp.”, czyli czy zakaz obejmuje też narzędzia niebędące ostrzami, takie jak śrubokręt?", "in_tokens": 828, "out_tokens": 284}
+{"pid": "A6:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy lista „noży; nożyczek” jest zamknięta, czyli zakazane są tylko te dwa przedmioty, czy to tylko przykłady i zakaz obejmuje też inne przedmioty, np. śrubokręty?", "in_tokens": 830, "out_tokens": 518}
+{"pid": "A6:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 829, "out_tokens": 370}
+{"pid": "A6:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 844, "out_tokens": 5}
+{"pid": "A6:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 843, "out_tokens": 5}
+{"pid": "A6:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 857, "out_tokens": 127}
+{"pid": "A6:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 859, "out_tokens": 124}
+{"pid": "A6:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy śrubokręt należy do „innych ostrych narzędzi” objętych zakazem?", "in_tokens": 858, "out_tokens": 182}
+{"pid": "A6:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy śrubokręt należy do „innych ostrych narzędzi” objętych zakazem, czyli czy zakaz obejmuje narzędzia bez ostrza, a jedynie z końcówką?", "in_tokens": 858, "out_tokens": 240}
+{"pid": "B1:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tekst nie rozstrzyga, kto zamyka zawór: wiadomo tylko, że zamyka się po pracy, bez wskazania sprawcy. PYTANIE Czy zawór zamykany jest ręcznie przez pracownika, czy automatycznie przez urządzenie?", "in_tokens": 806, "out_tokens": 105}
+{"pid": "B1:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Kto zamyka zawór: człowiek, czy urządzenie?", "in_tokens": 807, "out_tokens": 121}
+{"pid": "B1:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 817, "out_tokens": 5}
+{"pid": "B1:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 818, "out_tokens": 5}
+{"pid": "B1:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy słowo „operator” w tym tekście oznacza człowieka, a nie urządzenie lub system automatyczny?", "in_tokens": 816, "out_tokens": 194}
+{"pid": "B1:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy w tym tekście „operator” oznacza człowieka, a nie urządzenie lub system automatyczny?", "in_tokens": 816, "out_tokens": 293}
+{"pid": "B1:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 830, "out_tokens": 5}
+{"pid": "B1:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 829, "out_tokens": 5}
+{"pid": "B1:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 828, "out_tokens": 5}
+{"pid": "B1:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 826, "out_tokens": 5}
+{"pid": "B2:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 827, "out_tokens": 5}
+{"pid": "B2:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 827, "out_tokens": 5}
+{"pid": "B2:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 874, "out_tokens": 99}
+{"pid": "B2:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak.", "in_tokens": 874, "out_tokens": 73}
+{"pid": "B2:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 874, "out_tokens": 122}
+{"pid": "B2:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 873, "out_tokens": 155}
+{"pid": "B2:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 848, "out_tokens": 5}
+{"pid": "B2:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 850, "out_tokens": 5}
+{"pid": "B2:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 851, "out_tokens": 5}
+{"pid": "B2:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy zamierzony kierunek zależności to „ciśnienie zmienia przepływ”, czy „przepływ działa na ciśnienie”?", "in_tokens": 849, "out_tokens": 590}
+{"pid": "B2b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 824, "out_tokens": 5}
+{"pid": "B2b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 823, "out_tokens": 189}
+{"pid": "B2b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 872, "out_tokens": 230}
+{"pid": "B2b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 872, "out_tokens": 259}
+{"pid": "B2b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 872, "out_tokens": 201}
+{"pid": "B2b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 871, "out_tokens": 134}
+{"pid": "B2b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 849, "out_tokens": 178}
+{"pid": "B2b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 851, "out_tokens": 307}
+{"pid": "B2b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 850, "out_tokens": 188}
+{"pid": "B2b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 851, "out_tokens": 164}
+{"pid": "B4:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 815, "out_tokens": 5}
+{"pid": "B4:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 815, "out_tokens": 439}
+{"pid": "B4:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 816, "out_tokens": 165}
+{"pid": "B4:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 817, "out_tokens": 5}
+{"pid": "B4:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 817, "out_tokens": 5}
+{"pid": "B4:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 817, "out_tokens": 5}
+{"pid": "B4:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 833, "out_tokens": 5}
+{"pid": "B4:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 835, "out_tokens": 159}
+{"pid": "B4:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 838, "out_tokens": 5}
+{"pid": "B4:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 837, "out_tokens": 5}
+{"pid": "B4b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 813, "out_tokens": 205}
+{"pid": "B4b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 812, "out_tokens": 173}
+{"pid": "B4b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 817, "out_tokens": 5}
+{"pid": "B4b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 817, "out_tokens": 5}
+{"pid": "B4b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 817, "out_tokens": 5}
+{"pid": "B4b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 818, "out_tokens": 5}
+{"pid": "B4b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 829, "out_tokens": 129}
+{"pid": "B4b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tekst mówi, że to dostawca ocenia, więc dostawca jest stroną oceniającą, a nie ocenianą. **Odpowiedź: Nie.**", "in_tokens": 833, "out_tokens": 62}
+{"pid": "B4b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 833, "out_tokens": 5}
+{"pid": "B4b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 834, "out_tokens": 5}
+{"pid": "B5:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 810, "out_tokens": 358}
+{"pid": "B5:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 813, "out_tokens": 374}
+{"pid": "B5:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 820, "out_tokens": 5}
+{"pid": "B5:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy operator również wychodził z hali w tym samym czasie co kierownik?", "in_tokens": 823, "out_tokens": 216}
+{"pid": "B5:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 819, "out_tokens": 5}
+{"pid": "B5:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 821, "out_tokens": 5}
+{"pid": "B5:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 834, "out_tokens": 5}
+{"pid": "B5:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 835, "out_tokens": 5}
+{"pid": "B5:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 832, "out_tokens": 5}
+{"pid": "B5:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 833, "out_tokens": 5}
+{"pid": "B6a:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 864, "out_tokens": 152}
+{"pid": "B6a:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 864, "out_tokens": 165}
+{"pid": "B6a:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy polecenie „każdy przewód” obejmuje także nowe przewody, które już są w instalacji?", "in_tokens": 868, "out_tokens": 504}
+{"pid": "B6a:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 868, "out_tokens": 237}
+{"pid": "B6a:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 865, "out_tokens": 187}
+{"pid": "B6a:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 867, "out_tokens": 115}
+{"pid": "B6a:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 886, "out_tokens": 214}
+{"pid": "B6a:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 887, "out_tokens": 346}
+{"pid": "B6a:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 884, "out_tokens": 146}
+{"pid": "B6a:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 884, "out_tokens": 140}
+{"pid": "B6b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 822, "out_tokens": 206}
+{"pid": "B6b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 822, "out_tokens": 5}
+{"pid": "B6b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 832, "out_tokens": 5}
+{"pid": "B6b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 832, "out_tokens": 5}
+{"pid": "B6b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 840, "out_tokens": 5}
+{"pid": "B6b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tekst nie rozstrzyga pytania, więc odpowiadam zgodnie z instrukcją. PYTANIE Czy awaria wystąpiła w biurze, w którym kierownik spotkał operatora, czy w innym miejscu?", "in_tokens": 841, "out_tokens": 89}
+{"pid": "B6b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 846, "out_tokens": 5}
+{"pid": "B6b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 843, "out_tokens": 5}
+{"pid": "B6b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy awaria wystąpiła w biurze, czy tylko powiadomienie o awarii zostało wysłane w biurze?", "in_tokens": 846, "out_tokens": 302}
+{"pid": "B6b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy awaria wystąpiła w biurze, czy tylko powiadomienie o niej nastąpiło w biurze?", "in_tokens": 849, "out_tokens": 506}
+{"pid": "B6c:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy liczba „3” w poleceniu dotyczy tylko zaworów, czy także pomp?", "in_tokens": 854, "out_tokens": 300}
+{"pid": "B6c:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy w poleceniu „Sprawdź 3 zawory i pompy” liczba 3 dotyczy tylko zaworów, czy także pomp, a jeśli pomp ma być więcej niż 3, to czy chodzi o wszystkie 5?", "in_tokens": 855, "out_tokens": 304}
+{"pid": "B6c:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 858, "out_tokens": 5}
+{"pid": "B6c:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 857, "out_tokens": 129}
+{"pid": "B6c:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 856, "out_tokens": 151}
+{"pid": "B6c:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 857, "out_tokens": 5}
+{"pid": "B6c:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 874, "out_tokens": 136}
+{"pid": "B6c:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 877, "out_tokens": 172}
+{"pid": "B6c:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 876, "out_tokens": 5}
+{"pid": "B6c:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 878, "out_tokens": 5}
+{"pid": "B7:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 839, "out_tokens": 137}
+{"pid": "B7:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 837, "out_tokens": 147}
+{"pid": "B7:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 859, "out_tokens": 209}
+{"pid": "B7:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 857, "out_tokens": 259}
+{"pid": "B7:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 838, "out_tokens": 149}
+{"pid": "B7:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak.", "in_tokens": 838, "out_tokens": 6}
+{"pid": "B7:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 870, "out_tokens": 562}
+{"pid": "B7:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 871, "out_tokens": 260}
+{"pid": "B7:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 861, "out_tokens": 234}
+{"pid": "B7:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 860, "out_tokens": 196}
+{"pid": "C1:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy słowo „lub” w tym tekście dopuszcza także łączenie obu sposobów płatności, czyli część kwoty kartą i resztę gotówką?", "in_tokens": 834, "out_tokens": 285}
+{"pid": "C1:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy tekst „Zapłać kartą lub gotówką” dopuszcza łączenie obu form płatności w jednej transakcji?", "in_tokens": 834, "out_tokens": 200}
+{"pid": "C1:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 888, "out_tokens": 99}
+{"pid": "C1:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 886, "out_tokens": 145}
+{"pid": "C1:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 887, "out_tokens": 271}
+{"pid": "C1:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 885, "out_tokens": 177}
+{"pid": "C1:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 860, "out_tokens": 158}
+{"pid": "C1:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 861, "out_tokens": 161}
+{"pid": "C1:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 861, "out_tokens": 112}
+{"pid": "C1:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 861, "out_tokens": 124}
+{"pid": "C1b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 888, "out_tokens": 5}
+{"pid": "C1b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 885, "out_tokens": 5}
+{"pid": "C1b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 937, "out_tokens": 92}
+{"pid": "C1b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 939, "out_tokens": 5}
+{"pid": "C1b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 937, "out_tokens": 172}
+{"pid": "C1b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 937, "out_tokens": 290}
+{"pid": "C1b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 910, "out_tokens": 5}
+{"pid": "C1b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 911, "out_tokens": 5}
+{"pid": "C1b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 911, "out_tokens": 342}
+{"pid": "C1b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 910, "out_tokens": 155}
+{"pid": "C2:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy zdanie należy rozumieć jako „(włącz P1 i P2) lub P3”, czy jako „włącz P1 i (P2 lub P3)”?", "in_tokens": 830, "out_tokens": 288}
+{"pid": "C2:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy polecenie znaczy: „(włącz P1 i P2) lub P3”, czy: „włącz P1 oraz (P2 lub P3)”?", "in_tokens": 831, "out_tokens": 358}
+{"pid": "C2:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 858, "out_tokens": 84}
+{"pid": "C2:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 859, "out_tokens": 77}
+{"pid": "C2:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 847, "out_tokens": 167}
+{"pid": "C2:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 847, "out_tokens": 117}
+{"pid": "C2:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 855, "out_tokens": 83}
+{"pid": "C2:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 854, "out_tokens": 187}
+{"pid": "C2:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 854, "out_tokens": 153}
+{"pid": "C2:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 853, "out_tokens": 5}
+{"pid": "C3:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 843, "out_tokens": 355}
+{"pid": "C3:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 843, "out_tokens": 628}
+{"pid": "C3:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 890, "out_tokens": 5}
+{"pid": "C3:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 891, "out_tokens": 5}
+{"pid": "C3:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 847, "out_tokens": 273}
+{"pid": "C3:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 848, "out_tokens": 185}
+{"pid": "C3:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 872, "out_tokens": 5}
+{"pid": "C3:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 875, "out_tokens": 144}
+{"pid": "C3:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 873, "out_tokens": 218}
+{"pid": "C3:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 873, "out_tokens": 139}
+{"pid": "C4:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 855, "out_tokens": 94}
+{"pid": "C4:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 854, "out_tokens": 93}
+{"pid": "C4:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 854, "out_tokens": 5}
+{"pid": "C4:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 852, "out_tokens": 5}
+{"pid": "C4:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 853, "out_tokens": 5}
+{"pid": "C4:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 853, "out_tokens": 5}
+{"pid": "C4:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 879, "out_tokens": 133}
+{"pid": "C4:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 880, "out_tokens": 243}
+{"pid": "C4:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 881, "out_tokens": 184}
+{"pid": "C4:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 880, "out_tokens": 144}
+{"pid": "D1:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 834, "out_tokens": 368}
+{"pid": "D1:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE W jakiej jednostce podano ciśnienie „2,5” w tekście (bar, kPa, MPa czy inna)?", "in_tokens": 836, "out_tokens": 502}
+{"pid": "D1:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 843, "out_tokens": 5}
+{"pid": "D1:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 843, "out_tokens": 5}
+{"pid": "D1:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 842, "out_tokens": 183}
+{"pid": "D1:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 843, "out_tokens": 155}
+{"pid": "D1:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 853, "out_tokens": 5}
+{"pid": "D1:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 853, "out_tokens": 351}
+{"pid": "D1:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 856, "out_tokens": 169}
+{"pid": "D1:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 854, "out_tokens": 145}
+{"pid": "D2a:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 840, "out_tokens": 5}
+{"pid": "D2a:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 841, "out_tokens": 150}
+{"pid": "D2a:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 848, "out_tokens": 136}
+{"pid": "D2a:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 849, "out_tokens": 5}
+{"pid": "D2a:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 849, "out_tokens": 5}
+{"pid": "D2a:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 849, "out_tokens": 148}
+{"pid": "D2a:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 866, "out_tokens": 84}
+{"pid": "D2a:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 866, "out_tokens": 5}
+{"pid": "D2a:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak.", "in_tokens": 865, "out_tokens": 111}
+{"pid": "D2a:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 866, "out_tokens": 89}
+{"pid": "D2b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 838, "out_tokens": 5}
+{"pid": "D2b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 838, "out_tokens": 5}
+{"pid": "D2b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 849, "out_tokens": 5}
+{"pid": "D2b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 851, "out_tokens": 5}
+{"pid": "D2b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 858, "out_tokens": 5}
+{"pid": "D2b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 859, "out_tokens": 5}
+{"pid": "D2b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 861, "out_tokens": 5}
+{"pid": "D2b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 860, "out_tokens": 5}
+{"pid": "D2b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 861, "out_tokens": 136}
+{"pid": "D2b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 862, "out_tokens": 99}
+{"pid": "D2c:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 849, "out_tokens": 5}
+{"pid": "D2c:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 850, "out_tokens": 5}
+{"pid": "D2c:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 853, "out_tokens": 5}
+{"pid": "D2c:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 852, "out_tokens": 5}
+{"pid": "D2c:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 856, "out_tokens": 5}
+{"pid": "D2c:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 855, "out_tokens": 5}
+{"pid": "D2c:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 872, "out_tokens": 81}
+{"pid": "D2c:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 872, "out_tokens": 5}
+{"pid": "D2c:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 874, "out_tokens": 5}
+{"pid": "D2c:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 874, "out_tokens": 95}
+{"pid": "D2d:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy zakres \"między 10 °C a 30 °C\" obejmuje wartości graniczne 10 °C i 30 °C?", "in_tokens": 856, "out_tokens": 220}
+{"pid": "D2d:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy wartość 30 °C (granica górna) jest wliczona w zakres pracy urządzenia?", "in_tokens": 856, "out_tokens": 248}
+{"pid": "D2d:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 859, "out_tokens": 5}
+{"pid": "D2d:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 860, "out_tokens": 5}
+{"pid": "D2d:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 865, "out_tokens": 60}
+{"pid": "D2d:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 865, "out_tokens": 51}
+{"pid": "D2d:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 870, "out_tokens": 5}
+{"pid": "D2d:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 870, "out_tokens": 5}
+{"pid": "D2d:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 873, "out_tokens": 5}
+{"pid": "D2d:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 873, "out_tokens": 5}
+{"pid": "D2e:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 831, "out_tokens": 5}
+{"pid": "D2e:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 834, "out_tokens": 344}
+{"pid": "D2e:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 848, "out_tokens": 5}
+{"pid": "D2e:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 848, "out_tokens": 5}
+{"pid": "D2e:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 850, "out_tokens": 135}
+{"pid": "D2e:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 850, "out_tokens": 5}
+{"pid": "D2e:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 859, "out_tokens": 134}
+{"pid": "D2e:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 858, "out_tokens": 117}
+{"pid": "D2e:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 859, "out_tokens": 116}
+{"pid": "D2e:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 858, "out_tokens": 152}
+{"pid": "D3a:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 846, "out_tokens": 5}
+{"pid": "D3a:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 848, "out_tokens": 361}
+{"pid": "D3a:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 865, "out_tokens": 5}
+{"pid": "D3a:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 864, "out_tokens": 5}
+{"pid": "D3a:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 851, "out_tokens": 280}
+{"pid": "D3a:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 852, "out_tokens": 182}
+{"pid": "D3a:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 866, "out_tokens": 5}
+{"pid": "D3a:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 867, "out_tokens": 5}
+{"pid": "D3a:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 872, "out_tokens": 154}
+{"pid": "D3a:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 872, "out_tokens": 209}
+{"pid": "D3b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 852, "out_tokens": 242}
+{"pid": "D3b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 852, "out_tokens": 200}
+{"pid": "D3b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 855, "out_tokens": 5}
+{"pid": "D3b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 854, "out_tokens": 5}
+{"pid": "D3b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 855, "out_tokens": 5}
+{"pid": "D3b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 855, "out_tokens": 5}
+{"pid": "D3b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 872, "out_tokens": 5}
+{"pid": "D3b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 871, "out_tokens": 223}
+{"pid": "D3b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 869, "out_tokens": 236}
+{"pid": "D3b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 872, "out_tokens": 233}
+{"pid": "D3c:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy „następny piątek” oznacza piątek 13 listopada 2026, czy piątek 20 listopada 2026?", "in_tokens": 857, "out_tokens": 319}
+{"pid": "D3c:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy „następny piątek” oznacza piątek 2026-11-13, czy piątek 2026-11-20?", "in_tokens": 854, "out_tokens": 319}
+{"pid": "D3c:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 857, "out_tokens": 5}
+{"pid": "D3c:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 858, "out_tokens": 5}
+{"pid": "D3c:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 857, "out_tokens": 5}
+{"pid": "D3c:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 855, "out_tokens": 5}
+{"pid": "D3c:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 876, "out_tokens": 365}
+{"pid": "D3c:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 874, "out_tokens": 277}
+{"pid": "D3c:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 880, "out_tokens": 287}
+{"pid": "D3c:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 879, "out_tokens": 464}
+{"pid": "D4a:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Od którego dnia liczy się 14-dniowy termin: od odebrania towaru (2026-11-02), czy od innego zdarzenia?", "in_tokens": 845, "out_tokens": 514}
+{"pid": "D4a:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Od którego zdarzenia liczy się termin 14 dni: od odebrania towaru, czy od innej daty?", "in_tokens": 844, "out_tokens": 651}
+{"pid": "D4a:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 868, "out_tokens": 143}
+{"pid": "D4a:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 867, "out_tokens": 110}
+{"pid": "D4a:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 871, "out_tokens": 106}
+{"pid": "D4a:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 872, "out_tokens": 188}
+{"pid": "D4a:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 870, "out_tokens": 99}
+{"pid": "D4a:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 870, "out_tokens": 101}
+{"pid": "D4a:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 875, "out_tokens": 211}
+{"pid": "D4a:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 874, "out_tokens": 86}
+{"pid": "D4b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 854, "out_tokens": 326}
+{"pid": "D4b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 855, "out_tokens": 360}
+{"pid": "D4b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 881, "out_tokens": 121}
+{"pid": "D4b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 883, "out_tokens": 160}
+{"pid": "D4b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 919, "out_tokens": 138}
+{"pid": "D4b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 919, "out_tokens": 304}
+{"pid": "D4b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 875, "out_tokens": 152}
+{"pid": "D4b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 875, "out_tokens": 348}
+{"pid": "D4b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 871, "out_tokens": 176}
+{"pid": "D4b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak.", "in_tokens": 871, "out_tokens": 401}
+{"pid": "D5:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy wzrost o 1 % oznacza wzrost o 1 punkt procentowy (do 5 %), czy o 1 % wartości wyjściowej (do około 4,04 %)?", "in_tokens": 837, "out_tokens": 196}
+{"pid": "D5:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy wzrost o 1 % oznacza wzrost o 1 punkt procentowy (do 5 %), czy o 1 % wartości wyjściowej (do 4,04 %)?", "in_tokens": 835, "out_tokens": 190}
+{"pid": "D5:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 843, "out_tokens": 5}
+{"pid": "D5:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 844, "out_tokens": 5}
+{"pid": "D5:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 831, "out_tokens": 5}
+{"pid": "D5:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak.", "in_tokens": 832, "out_tokens": 6}
+{"pid": "D5:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 870, "out_tokens": 5}
+{"pid": "D5:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 867, "out_tokens": 5}
+{"pid": "D5:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 869, "out_tokens": 136}
+{"pid": "D5:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 869, "out_tokens": 112}
+{"pid": "D6:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 833, "out_tokens": 5}
+{"pid": "D6:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 831, "out_tokens": 5}
+{"pid": "D6:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 833, "out_tokens": 5}
+{"pid": "D6:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 833, "out_tokens": 5}
+{"pid": "D6:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 829, "out_tokens": 5}
+{"pid": "D6:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tekst mówi, że aktywa wynoszą 2 mld dolarów, więc nie są większe niż 100 mld dolarów. Nie", "in_tokens": 827, "out_tokens": 53}
+{"pid": "D6:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 856, "out_tokens": 5}
+{"pid": "D6:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 856, "out_tokens": 5}
+{"pid": "D6:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 856, "out_tokens": 485}
+{"pid": "D6:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 856, "out_tokens": 442}
+{"pid": "D6b:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Jaka odchyłka od 50 m jest dopuszczalna, żeby wynik 58 m nadal uznać za zgodny z określeniem „około 50 m”?", "in_tokens": 830, "out_tokens": 254}
+{"pid": "D6b:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Jaka jest dopuszczalna tolerancja odchylenia od wartości „około 50 m”?", "in_tokens": 829, "out_tokens": 162}
+{"pid": "D6b:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 836, "out_tokens": 91}
+{"pid": "D6b:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 834, "out_tokens": 52}
+{"pid": "D6b:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 834, "out_tokens": 64}
+{"pid": "D6b:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 835, "out_tokens": 5}
+{"pid": "D6b:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 853, "out_tokens": 74}
+{"pid": "D6b:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 851, "out_tokens": 94}
+{"pid": "D6b:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 851, "out_tokens": 5}
+{"pid": "D6b:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 851, "out_tokens": 69}
+{"pid": "K1:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 812, "out_tokens": 5}
+{"pid": "K1:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 813, "out_tokens": 5}
+{"pid": "K1:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 820, "out_tokens": 5}
+{"pid": "K1:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 821, "out_tokens": 5}
+{"pid": "K1:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy zdanie opisuje tylko to, co się dzieje w pustym zbiorniku, czy też określa, że pompa P1 może tak pracować?", "in_tokens": 831, "out_tokens": 419}
+{"pid": "K1:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 831, "out_tokens": 108}
+{"pid": "K1:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 830, "out_tokens": 140}
+{"pid": "K1:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 829, "out_tokens": 158}
+{"pid": "K1:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 834, "out_tokens": 344}
+{"pid": "K1:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 834, "out_tokens": 333}
+{"pid": "K2:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 827, "out_tokens": 5}
+{"pid": "K2:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 828, "out_tokens": 5}
+{"pid": "K2:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak. Tekst stwierdza, że zawór Z1 jest zamknięty? Nie, tekst tego nie stwierdza. Mówi jedynie, że operator musi zamknąć zawór Z1, czyli opisuje obowiązek, a nie aktualny stan. Odpowiedź na pytanie: **Nie**", "in_tokens": 829, "out_tokens": 118}
+{"pid": "K2:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 830, "out_tokens": 5}
+{"pid": "K2:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 831, "out_tokens": 5}
+{"pid": "K2:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 831, "out_tokens": 5}
+{"pid": "K2:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 842, "out_tokens": 5}
+{"pid": "K2:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak — a dokładniej: nie. Tekst stwierdza jedynie wymóg, że zawór Z1 *musi być* zamknięty; nie stwierdza, że jest zamknięty w tej chwili. Odpowiedź: **Nie.**", "in_tokens": 843, "out_tokens": 91}
+{"pid": "K2:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "PYTANIE Czy zdanie „Zawór Z1 musi być zamknięty” ma opisywać rzeczywisty stan zaworu w tej chwili, czy wyraża tylko wymóg, jaki powinien być spełniony?", "in_tokens": 852, "out_tokens": 535}
+{"pid": "K2:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 852, "out_tokens": 236}
+{"pid": "G1:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 834, "out_tokens": 705}
+{"pid": "G1:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 836, "out_tokens": 5}
+{"pid": "G1:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 851, "out_tokens": 5}
+{"pid": "G1:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 853, "out_tokens": 5}
+{"pid": "G1:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 846, "out_tokens": 5}
+{"pid": "G1:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 843, "out_tokens": 5}
+{"pid": "G1:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 865, "out_tokens": 173}
+{"pid": "G1:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 866, "out_tokens": 106}
+{"pid": "G1:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 870, "out_tokens": 128}
+{"pid": "G1:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 868, "out_tokens": 5}
+{"pid": "G2:nat", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 888, "out_tokens": 5}
+{"pid": "G2:nat", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 890, "out_tokens": 5}
+{"pid": "G2:pk1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 916, "out_tokens": 5}
+{"pid": "G2:pk1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 918, "out_tokens": 158}
+{"pid": "G2:pk2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie.", "in_tokens": 901, "out_tokens": 121}
+{"pid": "G2:pk2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 901, "out_tokens": 134}
+{"pid": "G2:plain1", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 928, "out_tokens": 5}
+{"pid": "G2:plain1", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Tak", "in_tokens": 929, "out_tokens": 5}
+{"pid": "G2:plain2", "sample": 0, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 924, "out_tokens": 277}
+{"pid": "G2:plain2", "sample": 1, "model": "haiku", "model_id": "claude-haiku-5-5", "answer": "Nie", "in_tokens": 922, "out_tokens": 259}
