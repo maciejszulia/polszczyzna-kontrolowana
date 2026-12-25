@@ -1,0 +1,440 @@
+{"pid": "A1:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy „kurek” w drugim zdaniu to ten sam element co „zawór”, który operator ma zamknąć w pierwszym zdaniu?", "in_tokens": 816, "out_tokens": 172}
+{"pid": "A1:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy „kurek” w drugim zdaniu to ten sam element co „zawór” z pierwszego zdania?", "in_tokens": 815, "out_tokens": 111}
+{"pid": "A1:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 824, "out_tokens": 86}
+{"pid": "A1:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 824, "out_tokens": 74}
+{"pid": "A1:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 822, "out_tokens": 228}
+{"pid": "A1:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy „zawór Z1” i „kurek K1” to ten sam element instalacji?", "in_tokens": 823, "out_tokens": 103}
+{"pid": "A1:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 837, "out_tokens": 5}
+{"pid": "A1:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 838, "out_tokens": 5}
+{"pid": "A1:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 838, "out_tokens": 5}
+{"pid": "A1:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 839, "out_tokens": 68}
+{"pid": "A2:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy w poleceniu „Wymień filtr” chodziło o wymianę tylko filtra F1, tylko filtra F2, czy obu filtrów?", "in_tokens": 818, "out_tokens": 63}
+{"pid": "A2:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE Czy polecenie „Wymień filtr” dotyczyło tylko filtra F1, tylko filtra F2, czy obu filtrów?", "in_tokens": 818, "out_tokens": 58}
+{"pid": "A2:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 826, "out_tokens": 5}
+{"pid": "A2:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 827, "out_tokens": 5}
+{"pid": "A2:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 821, "out_tokens": 5}
+{"pid": "A2:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 822, "out_tokens": 5}
+{"pid": "A2:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 840, "out_tokens": 5}
+{"pid": "A2:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 840, "out_tokens": 5}
+{"pid": "A2:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 835, "out_tokens": 52}
+{"pid": "A2:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 836, "out_tokens": 5}
+{"pid": "A2b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Który zawór (Z1, Z2 czy Z3, a może wszystkie) operator ma sprawdzić przed uruchomieniem pompy P1?", "in_tokens": 859, "out_tokens": 161}
+{"pid": "A2b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Który zawór (Z1, Z2, Z3 czy wszystkie) operator ma sprawdzić przed uruchomieniem pompy P1?", "in_tokens": 860, "out_tokens": 142}
+{"pid": "A2b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 865, "out_tokens": 77}
+{"pid": "A2b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 865, "out_tokens": 137}
+{"pid": "A2b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 868, "out_tokens": 38}
+{"pid": "A2b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 869, "out_tokens": 81}
+{"pid": "A2b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 877, "out_tokens": 51}
+{"pid": "A2b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 876, "out_tokens": 5}
+{"pid": "A2b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 880, "out_tokens": 65}
+{"pid": "A2b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 881, "out_tokens": 58}
+{"pid": "A3:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czyją pompę masz na myśli, pisząc „jego pompa”: Jana, Piotra czy jeszcze innej osoby?", "in_tokens": 796, "out_tokens": 242}
+{"pid": "A3:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy słowo „jego” odnosi się do pompy Piotra, czy do pompy Jana?", "in_tokens": 794, "out_tokens": 81}
+{"pid": "A3:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 797, "out_tokens": 231}
+{"pid": "A3:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 797, "out_tokens": 403}
+{"pid": "A3:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy to, co Jan powiedział Piotrowi, jest prawdą, czyli czy pompa Piotra rzeczywiście przecieka?", "in_tokens": 799, "out_tokens": 162}
+{"pid": "A3:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy to, co Jan powiedział Piotrowi, jest prawdą, czyli czy pompa Piotra rzeczywiście przecieka?", "in_tokens": 799, "out_tokens": 168}
+{"pid": "A3:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 818, "out_tokens": 335}
+{"pid": "A3:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 818, "out_tokens": 217}
+{"pid": "A3:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 819, "out_tokens": 5}
+{"pid": "A3:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 819, "out_tokens": 5}
+{"pid": "A3b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy słowo „swoje” oznacza tu stanowisko operatora, czy stanowisko kierownika?", "in_tokens": 807, "out_tokens": 176}
+{"pid": "A3b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy słowo „swoje” oznacza tu stanowisko operatora, czy stanowisko kierownika?", "in_tokens": 805, "out_tokens": 190}
+{"pid": "A3b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 806, "out_tokens": 146}
+{"pid": "A3b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 807, "out_tokens": 180}
+{"pid": "A3b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 807, "out_tokens": 5}
+{"pid": "A3b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 805, "out_tokens": 133}
+{"pid": "A3b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 826, "out_tokens": 95}
+{"pid": "A3b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 826, "out_tokens": 66}
+{"pid": "A3b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 824, "out_tokens": 5}
+{"pid": "A3b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 825, "out_tokens": 5}
+{"pid": "A3c:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zaimek „go” w zdaniu „Wymień go” odnosi się do zaworu Z1, czy do filtra F1?", "in_tokens": 799, "out_tokens": 124}
+{"pid": "A3c:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy słowo „go” w zdaniu „Wymień go” odnosi się do zaworu Z1, czy do filtra F1?", "in_tokens": 799, "out_tokens": 115}
+{"pid": "A3c:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 806, "out_tokens": 5}
+{"pid": "A3c:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 805, "out_tokens": 96}
+{"pid": "A3c:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 803, "out_tokens": 5}
+{"pid": "A3c:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 803, "out_tokens": 5}
+{"pid": "A3c:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 827, "out_tokens": 5}
+{"pid": "A3c:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 828, "out_tokens": 5}
+{"pid": "A3c:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 826, "out_tokens": 5}
+{"pid": "A3c:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 822, "out_tokens": 84}
+{"pid": "A4:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 864, "out_tokens": 226}
+{"pid": "A4:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy przez „ostatni raport” rozumiesz najnowszy gotowy raport (nr 3), czy raport końcowy (nr 5), który należy wysłać, gdy powstanie?", "in_tokens": 864, "out_tokens": 326}
+{"pid": "A4:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 868, "out_tokens": 5}
+{"pid": "A4:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 867, "out_tokens": 5}
+{"pid": "A4:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 864, "out_tokens": 44}
+{"pid": "A4:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 863, "out_tokens": 45}
+{"pid": "A4:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 883, "out_tokens": 29}
+{"pid": "A4:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 882, "out_tokens": 40}
+{"pid": "A4:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 881, "out_tokens": 49}
+{"pid": "A4:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 881, "out_tokens": 58}
+{"pid": "A5a:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Jak często (np. co ile godzin lub ile razy na dobę) operator ma sprawdzać ciśnienie, aby spełnić wymóg „regularnie”?", "in_tokens": 827, "out_tokens": 67}
+{"pid": "A5a:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Jak często (co najmniej ile razy i w jakim okresie) operator ma sprawdzać ciśnienie?", "in_tokens": 829, "out_tokens": 88}
+{"pid": "A5a:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 833, "out_tokens": 36}
+{"pid": "A5a:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 832, "out_tokens": 113}
+{"pid": "A5a:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 833, "out_tokens": 47}
+{"pid": "A5a:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 833, "out_tokens": 58}
+{"pid": "A5a:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 848, "out_tokens": 5}
+{"pid": "A5a:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 849, "out_tokens": 5}
+{"pid": "A5a:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 849, "out_tokens": 5}
+{"pid": "A5a:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 848, "out_tokens": 43}
+{"pid": "A5b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Jaki maksymalny czas od wykrycia awarii rozumie Pan/Pani przez „niezwłocznie”, czyli czy zgłoszenie po 3 godzinach mieści się w tym terminie?", "in_tokens": 842, "out_tokens": 137}
+{"pid": "A5b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zgłoszenie po trzech godzinach od wykrycia awarii (o 11:00, gdy wykryto ją o 8:00) uznaje Pan/Pani za dokonane „niezwłocznie”, czy też istniały okoliczności (np. brak możliwości wcześniejszego zgłoszenia) lub określony maksymalny czas, który należy przyjąć?", "in_tokens": 841, "out_tokens": 140}
+{"pid": "A5b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 859, "out_tokens": 5}
+{"pid": "A5b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 858, "out_tokens": 5}
+{"pid": "A5b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 859, "out_tokens": 5}
+{"pid": "A5b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 859, "out_tokens": 5}
+{"pid": "A5b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 863, "out_tokens": 5}
+{"pid": "A5b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 865, "out_tokens": 5}
+{"pid": "A5b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 864, "out_tokens": 5}
+{"pid": "A5b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 864, "out_tokens": 5}
+{"pid": "A5c:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 801, "out_tokens": 183}
+{"pid": "A5c:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 800, "out_tokens": 148}
+{"pid": "A5c:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 807, "out_tokens": 44}
+{"pid": "A5c:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 810, "out_tokens": 5}
+{"pid": "A5c:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 807, "out_tokens": 5}
+{"pid": "A5c:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 808, "out_tokens": 5}
+{"pid": "A5c:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 823, "out_tokens": 5}
+{"pid": "A5c:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 823, "out_tokens": 49}
+{"pid": "A5c:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 821, "out_tokens": 5}
+{"pid": "A5c:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 820, "out_tokens": 26}
+{"pid": "A6:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy przez „itp.” rozumie Pan/Pani tylko przedmioty służące do cięcia, czy wszystkie ostre lub spiczaste przedmioty, którymi można kogoś zranić, w tym śrubokręty?", "in_tokens": 808, "out_tokens": 161}
+{"pid": "A6:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE Czy określenie „itp.” obejmuje wszystkie przedmioty, którymi można kogoś zranić (w tym śrubokręty), czy tylko przedmioty służące do cięcia, takie jak noże i nożyczki?", "in_tokens": 806, "out_tokens": 174}
+{"pid": "A6:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 808, "out_tokens": 142}
+{"pid": "A6:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 811, "out_tokens": 158}
+{"pid": "A6:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 823, "out_tokens": 5}
+{"pid": "A6:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 822, "out_tokens": 5}
+{"pid": "A6:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 837, "out_tokens": 66}
+{"pid": "A6:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 836, "out_tokens": 93}
+{"pid": "A6:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy śrubokręt, który wniósł gość, uznaje Pan/Pani za ostre narzędzie objęte zakazem?", "in_tokens": 838, "out_tokens": 194}
+{"pid": "A6:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy śrubokręt (także płaski lub z tępą końcówką) zalicza się do „ostrych narzędzi” objętych zakazem?", "in_tokens": 839, "out_tokens": 164}
+{"pid": "B1:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy po pracy zawór zamyka się samoczynnie, czy musi go zamknąć człowiek?", "in_tokens": 786, "out_tokens": 120}
+{"pid": "B1:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zawór po pracy zamyka się samoczynnie, czy ma go zamknąć człowiek?", "in_tokens": 783, "out_tokens": 110}
+{"pid": "B1:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 797, "out_tokens": 5}
+{"pid": "B1:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 798, "out_tokens": 5}
+{"pid": "B1:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 796, "out_tokens": 210}
+{"pid": "B1:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 795, "out_tokens": 169}
+{"pid": "B1:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 808, "out_tokens": 5}
+{"pid": "B1:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 807, "out_tokens": 5}
+{"pid": "B1:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 806, "out_tokens": 5}
+{"pid": "B1:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 808, "out_tokens": 5}
+{"pid": "B2:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy w zdaniu „Ciśnienie zmienia przepływ” to ciśnienie wpływa na przepływ, czy przepływ wpływa na ciśnienie?", "in_tokens": 806, "out_tokens": 294}
+{"pid": "B2:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy w zdaniu „Ciśnienie zmienia przepływ” to ciśnienie wpływa na przepływ, czy przepływ wpływa na ciśnienie?", "in_tokens": 805, "out_tokens": 396}
+{"pid": "B2:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 853, "out_tokens": 5}
+{"pid": "B2:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 854, "out_tokens": 5}
+{"pid": "B2:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 853, "out_tokens": 101}
+{"pid": "B2:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 853, "out_tokens": 65}
+{"pid": "B2:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 829, "out_tokens": 52}
+{"pid": "B2:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 830, "out_tokens": 64}
+{"pid": "B2:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 827, "out_tokens": 262}
+{"pid": "B2:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 826, "out_tokens": 306}
+{"pid": "B2b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy w zdaniu „Napięcie wyłącza zabezpieczenie” to napięcie wyłącza zabezpieczenie, czy zabezpieczenie wyłącza napięcie?", "in_tokens": 802, "out_tokens": 183}
+{"pid": "B2b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy w zdaniu „Napięcie wyłącza zabezpieczenie” to napięcie wyłącza zabezpieczenie, czy zabezpieczenie wyłącza napięcie?", "in_tokens": 803, "out_tokens": 178}
+{"pid": "B2b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 851, "out_tokens": 5}
+{"pid": "B2b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 850, "out_tokens": 75}
+{"pid": "B2b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 851, "out_tokens": 5}
+{"pid": "B2b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 851, "out_tokens": 5}
+{"pid": "B2b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 829, "out_tokens": 159}
+{"pid": "B2b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 829, "out_tokens": 141}
+{"pid": "B2b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 827, "out_tokens": 664}
+{"pid": "B2b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 830, "out_tokens": 385}
+{"pid": "B4:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy w zdaniu „Kontrola pracownika trwała 2 godziny” pracownik był osobą kontrolowaną, czy to on przeprowadzał kontrolę?", "in_tokens": 794, "out_tokens": 113}
+{"pid": "B4:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy w zdaniu „Kontrola pracownika trwała 2 godziny” to pracownik był kontrolowany, czy też to on przeprowadzał kontrolę?", "in_tokens": 795, "out_tokens": 115}
+{"pid": "B4:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 797, "out_tokens": 57}
+{"pid": "B4:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 795, "out_tokens": 5}
+{"pid": "B4:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 797, "out_tokens": 118}
+{"pid": "B4:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 794, "out_tokens": 104}
+{"pid": "B4:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 815, "out_tokens": 58}
+{"pid": "B4:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 815, "out_tokens": 5}
+{"pid": "B4:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 816, "out_tokens": 5}
+{"pid": "B4:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 817, "out_tokens": 5}
+{"pid": "B4b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy w zdaniu „Ocena dostawcy trwa 5 dni” dostawca jest oceniany, czy to on dokonuje oceny?", "in_tokens": 792, "out_tokens": 116}
+{"pid": "B4b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy w zdaniu „Ocena dostawcy trwa 5 dni” chodzi o ocenę, której dostawca podlega, czy o ocenę, którą dostawca sam przeprowadza?", "in_tokens": 793, "out_tokens": 151}
+{"pid": "B4b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 794, "out_tokens": 48}
+{"pid": "B4b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 796, "out_tokens": 84}
+{"pid": "B4b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 797, "out_tokens": 5}
+{"pid": "B4b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 797, "out_tokens": 5}
+{"pid": "B4b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 812, "out_tokens": 5}
+{"pid": "B4b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 809, "out_tokens": 5}
+{"pid": "B4b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 812, "out_tokens": 5}
+{"pid": "B4b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 813, "out_tokens": 5}
+{"pid": "B5:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 792, "out_tokens": 148}
+{"pid": "B5:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 790, "out_tokens": 214}
+{"pid": "B5:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy operator w chwili, gdy kierownik go zauważył, również wychodził z hali?", "in_tokens": 803, "out_tokens": 188}
+{"pid": "B5:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy operator, którego zauważył kierownik, również wychodził wtedy z hali?", "in_tokens": 801, "out_tokens": 357}
+{"pid": "B5:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 800, "out_tokens": 5}
+{"pid": "B5:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 800, "out_tokens": 5}
+{"pid": "B5:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 813, "out_tokens": 81}
+{"pid": "B5:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 813, "out_tokens": 5}
+{"pid": "B5:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 808, "out_tokens": 5}
+{"pid": "B5:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 809, "out_tokens": 5}
+{"pid": "B6a:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy słowo „stare” w poleceniu odnosi się zarówno do kabli, jak i do przewodów, czy tylko do kabli (czyli należało wymienić również nowe przewody)?", "in_tokens": 844, "out_tokens": 163}
+{"pid": "B6a:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy słowo „stare” w poleceniu odnosi się zarówno do kabli, jak i do przewodów, czy tylko do kabli, tak że wymienić należy wszystkie przewody, również nowe?", "in_tokens": 842, "out_tokens": 163}
+{"pid": "B6a:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 847, "out_tokens": 198}
+{"pid": "B6a:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 846, "out_tokens": 191}
+{"pid": "B6a:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 844, "out_tokens": 157}
+{"pid": "B6a:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 844, "out_tokens": 32}
+{"pid": "B6a:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 864, "out_tokens": 63}
+{"pid": "B6a:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 865, "out_tokens": 5}
+{"pid": "B6a:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 862, "out_tokens": 5}
+{"pid": "B6a:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 865, "out_tokens": 5}
+{"pid": "B6b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy określenie „w biurze” wskazuje miejsce, w którym wystąpiła awaria, czy miejsce, w którym kierownik powiadomił o niej operatora?", "in_tokens": 800, "out_tokens": 147}
+{"pid": "B6b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy określenie „w biurze” wskazuje miejsce wystąpienia awarii, czy miejsce, w którym kierownik powiadomił o niej operatora?", "in_tokens": 798, "out_tokens": 136}
+{"pid": "B6b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 811, "out_tokens": 30}
+{"pid": "B6b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 811, "out_tokens": 5}
+{"pid": "B6b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 819, "out_tokens": 118}
+{"pid": "B6b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 821, "out_tokens": 80}
+{"pid": "B6b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 824, "out_tokens": 5}
+{"pid": "B6b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 822, "out_tokens": 5}
+{"pid": "B6b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 828, "out_tokens": 57}
+{"pid": "B6b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 827, "out_tokens": 84}
+{"pid": "B6c:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy liczba „3” w poleceniu dotyczy także pomp (należy sprawdzić 3 pompy), czy tylko zaworów (należy sprawdzić wszystkie 5 pomp)?", "in_tokens": 834, "out_tokens": 147}
+{"pid": "B6c:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy liczba „3” w poleceniu dotyczy także pomp (należy sprawdzić 3 pompy), czy tylko zaworów (należy sprawdzić wszystkie 5 pomp)?", "in_tokens": 834, "out_tokens": 148}
+{"pid": "B6c:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 835, "out_tokens": 5}
+{"pid": "B6c:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 836, "out_tokens": 49}
+{"pid": "B6c:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 836, "out_tokens": 5}
+{"pid": "B6c:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 836, "out_tokens": 5}
+{"pid": "B6c:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 856, "out_tokens": 5}
+{"pid": "B6c:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 855, "out_tokens": 5}
+{"pid": "B6c:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 855, "out_tokens": 44}
+{"pid": "B6c:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 857, "out_tokens": 5}
+{"pid": "B7:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 816, "out_tokens": 360}
+{"pid": "B7:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy słowo „tylko” oznacza, że technik nie zrobił nic poza wymianą filtra F1, czy że filtr F1 jedynie wymienił (a np. go nie czyścił ani nie naprawiał), co nie wyklucza innych prac, takich jak wymiana uszczelki U1?", "in_tokens": 818, "out_tokens": 506}
+{"pid": "B7:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy wymiana uszczelki U1 jest czynnością przy filtrze F1 (np. czy U1 jest uszczelką tego filtra), odrębną od samej wymiany filtra?", "in_tokens": 834, "out_tokens": 250}
+{"pid": "B7:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy uszczelka U1 należy do filtra F1 (lub znajduje się przy nim), tak że jej wymiana jest inną czynnością wykonaną przy filtrze F1?", "in_tokens": 837, "out_tokens": 198}
+{"pid": "B7:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 817, "out_tokens": 133}
+{"pid": "B7:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 817, "out_tokens": 139}
+{"pid": "B7:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 847, "out_tokens": 140}
+{"pid": "B7:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 847, "out_tokens": 270}
+{"pid": "B7:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 840, "out_tokens": 5}
+{"pid": "B7:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 838, "out_tokens": 5}
+{"pid": "C1:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 815, "out_tokens": 175}
+{"pid": "C1:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 815, "out_tokens": 160}
+{"pid": "C1:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 866, "out_tokens": 135}
+{"pid": "C1:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 867, "out_tokens": 5}
+{"pid": "C1:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 866, "out_tokens": 159}
+{"pid": "C1:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 864, "out_tokens": 203}
+{"pid": "C1:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 840, "out_tokens": 39}
+{"pid": "C1:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 840, "out_tokens": 5}
+{"pid": "C1:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 840, "out_tokens": 5}
+{"pid": "C1:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 838, "out_tokens": 5}
+{"pid": "C1b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 867, "out_tokens": 56}
+{"pid": "C1b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 864, "out_tokens": 61}
+{"pid": "C1b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 916, "out_tokens": 5}
+{"pid": "C1b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 917, "out_tokens": 5}
+{"pid": "C1b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 916, "out_tokens": 126}
+{"pid": "C1b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 916, "out_tokens": 145}
+{"pid": "C1b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 888, "out_tokens": 5}
+{"pid": "C1b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 889, "out_tokens": 5}
+{"pid": "C1b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 890, "out_tokens": 109}
+{"pid": "C1b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 889, "out_tokens": 118}
+{"pid": "C2:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy polecenie należy rozumieć jako „(P1 i P2) lub P3”, czyli sama pompa P3 wystarcza, czy jako „P1 i (P2 lub P3)”, czyli pompa P1 musi być włączona zawsze?", "in_tokens": 809, "out_tokens": 174}
+{"pid": "C2:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy polecenie oznacza „włącz (P1 i P2) albo P3”, czy „włącz P1 oraz dodatkowo jedną z pomp P2 lub P3”?", "in_tokens": 808, "out_tokens": 162}
+{"pid": "C2:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 838, "out_tokens": 5}
+{"pid": "C2:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 837, "out_tokens": 5}
+{"pid": "C2:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 826, "out_tokens": 31}
+{"pid": "C2:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 828, "out_tokens": 56}
+{"pid": "C2:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 833, "out_tokens": 5}
+{"pid": "C2:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 832, "out_tokens": 5}
+{"pid": "C2:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 834, "out_tokens": 5}
+{"pid": "C2:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 832, "out_tokens": 5}
+{"pid": "C3:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy gdy pompa P1 pracuje, zawór Z1 musi pozostać otwarty, czy tylko nie ma obowiązku go zamykać?", "in_tokens": 821, "out_tokens": 266}
+{"pid": "C3:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy gdy pompa P1 pracuje, zawór Z1 ma pozostać otwarty, czy tylko nie ma wtedy obowiązku go zamykać?", "in_tokens": 823, "out_tokens": 337}
+{"pid": "C3:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 869, "out_tokens": 5}
+{"pid": "C3:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 871, "out_tokens": 5}
+{"pid": "C3:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 827, "out_tokens": 94}
+{"pid": "C3:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 825, "out_tokens": 146}
+{"pid": "C3:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 851, "out_tokens": 5}
+{"pid": "C3:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 852, "out_tokens": 54}
+{"pid": "C3:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 853, "out_tokens": 72}
+{"pid": "C3:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 852, "out_tokens": 5}
+{"pid": "C4:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zdanie „Wszystkie zawory nie są zamknięte” oznacza, że żaden zawór nie jest zamknięty, czy że tylko nie wszystkie zawory są zamknięte?", "in_tokens": 832, "out_tokens": 204}
+{"pid": "C4:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zdanie „Wszystkie zawory nie są zamknięte” oznacza, że żaden zawór nie jest zamknięty, czy że nie wszystkie zawory są zamknięte?", "in_tokens": 832, "out_tokens": 209}
+{"pid": "C4:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 831, "out_tokens": 5}
+{"pid": "C4:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 829, "out_tokens": 5}
+{"pid": "C4:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 834, "out_tokens": 5}
+{"pid": "C4:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 834, "out_tokens": 5}
+{"pid": "C4:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 858, "out_tokens": 52}
+{"pid": "C4:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 858, "out_tokens": 5}
+{"pid": "C4:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 858, "out_tokens": 5}
+{"pid": "C4:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 858, "out_tokens": 57}
+{"pid": "D1:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: W jakiej jednostce i w jakim odniesieniu (nadciśnienie czy ciśnienie absolutne) podana jest wartość 2,5 w zdaniu „Ciśnienie w instalacji: 2,5”?", "in_tokens": 816, "out_tokens": 151}
+{"pid": "D1:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy wartość „2,5” w tekście oznacza nadciśnienie wyrażone w barach?", "in_tokens": 815, "out_tokens": 184}
+{"pid": "D1:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 822, "out_tokens": 5}
+{"pid": "D1:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 823, "out_tokens": 5}
+{"pid": "D1:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 824, "out_tokens": 5}
+{"pid": "D1:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 823, "out_tokens": 44}
+{"pid": "D1:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 833, "out_tokens": 5}
+{"pid": "D1:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy podane w tekście 2,5 bar to nadciśnienie (wskazywane przez manometr), czy ciśnienie absolutne?", "in_tokens": 833, "out_tokens": 192}
+{"pid": "D1:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 835, "out_tokens": 114}
+{"pid": "D1:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 833, "out_tokens": 108}
+{"pid": "D2a:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy określenie „do 3 lat” obejmuje dzieci do dnia trzecich urodzin, czy także dzieci, które mają ukończone 3 lata, ale nie skończyły jeszcze 4 lat?", "in_tokens": 818, "out_tokens": 152}
+{"pid": "D2a:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy „do 3 lat” oznacza tylko dzieci, które nie ukończyły jeszcze 3. roku życia, czy także trzylatki aż do dnia 4. urodzin?", "in_tokens": 818, "out_tokens": 167}
+{"pid": "D2a:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 829, "out_tokens": 5}
+{"pid": "D2a:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 828, "out_tokens": 5}
+{"pid": "D2a:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 828, "out_tokens": 5}
+{"pid": "D2a:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 828, "out_tokens": 5}
+{"pid": "D2a:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 844, "out_tokens": 5}
+{"pid": "D2a:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 845, "out_tokens": 5}
+{"pid": "D2a:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 846, "out_tokens": 56}
+{"pid": "D2a:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 845, "out_tokens": 5}
+{"pid": "D2b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 815, "out_tokens": 94}
+{"pid": "D2b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 818, "out_tokens": 5}
+{"pid": "D2b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 828, "out_tokens": 5}
+{"pid": "D2b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 829, "out_tokens": 5}
+{"pid": "D2b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 837, "out_tokens": 5}
+{"pid": "D2b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 839, "out_tokens": 5}
+{"pid": "D2b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 840, "out_tokens": 5}
+{"pid": "D2b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 840, "out_tokens": 5}
+{"pid": "D2b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 838, "out_tokens": 94}
+{"pid": "D2b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 838, "out_tokens": 159}
+{"pid": "D2c:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 828, "out_tokens": 5}
+{"pid": "D2c:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 827, "out_tokens": 121}
+{"pid": "D2c:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 834, "out_tokens": 5}
+{"pid": "D2c:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 832, "out_tokens": 5}
+{"pid": "D2c:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 834, "out_tokens": 5}
+{"pid": "D2c:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 834, "out_tokens": 5}
+{"pid": "D2c:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 851, "out_tokens": 5}
+{"pid": "D2c:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 851, "out_tokens": 5}
+{"pid": "D2c:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 852, "out_tokens": 5}
+{"pid": "D2c:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 850, "out_tokens": 64}
+{"pid": "D2d:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zakres „między 10 °C a 30 °C” obejmuje wartości graniczne, czyli czy urządzenie może pracować przy temperaturze dokładnie 30 °C?", "in_tokens": 833, "out_tokens": 176}
+{"pid": "D2d:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zakres pracy „między 10 °C a 30 °C” obejmuje również wartości graniczne, w szczególności dokładnie 30 °C?", "in_tokens": 834, "out_tokens": 173}
+{"pid": "D2d:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 838, "out_tokens": 5}
+{"pid": "D2d:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 839, "out_tokens": 5}
+{"pid": "D2d:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 843, "out_tokens": 5}
+{"pid": "D2d:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 844, "out_tokens": 40}
+{"pid": "D2d:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 851, "out_tokens": 5}
+{"pid": "D2d:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 849, "out_tokens": 5}
+{"pid": "D2d:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 852, "out_tokens": 5}
+{"pid": "D2d:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 853, "out_tokens": 5}
+{"pid": "D2e:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy Adam, mający 25 lat i 6 miesięcy, jest jedną z osób startujących w tych zawodach?", "in_tokens": 814, "out_tokens": 439}
+{"pid": "D2e:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy Adam, mający 25 lat i 6 miesięcy, jest jednym z uczestników zawodów?", "in_tokens": 814, "out_tokens": 269}
+{"pid": "D2e:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 829, "out_tokens": 217}
+{"pid": "D2e:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 828, "out_tokens": 452}
+{"pid": "D2e:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy górna granica „co najwyżej 25 lat” obejmuje wszystkich, którzy nie ukończyli jeszcze 26 lat, czy kończy się dokładnie w dniu 25. urodzin?", "in_tokens": 829, "out_tokens": 346}
+{"pid": "D2e:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy górną granicę „co najwyżej 25 lat” liczy się w pełnych ukończonych latach (czyli można startować aż do dnia przed 26. urodzinami), czy tylko do dnia 25. urodzin?", "in_tokens": 829, "out_tokens": 321}
+{"pid": "D2e:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 838, "out_tokens": 108}
+{"pid": "D2e:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 838, "out_tokens": 70}
+{"pid": "D2e:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy górna granica „25 lat” obejmuje wszystkich, którzy nie ukończyli jeszcze 26 lat (wiek liczony w pełnych latach), czy kończy się w dniu 25. urodzin?", "in_tokens": 838, "out_tokens": 732}
+{"pid": "D2e:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy „co najwyżej 25 lat” obejmuje osoby, które ukończyły 25 lat, ale nie ukończyły jeszcze 26 (np. 25 lat i 6 miesięcy), czy granicą są dokładnie 25. urodziny?", "in_tokens": 838, "out_tokens": 447}
+{"pid": "D3a:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 827, "out_tokens": 5}
+{"pid": "D3a:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 824, "out_tokens": 188}
+{"pid": "D3a:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 843, "out_tokens": 5}
+{"pid": "D3a:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 845, "out_tokens": 5}
+{"pid": "D3a:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 829, "out_tokens": 100}
+{"pid": "D3a:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 830, "out_tokens": 103}
+{"pid": "D3a:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 847, "out_tokens": 5}
+{"pid": "D3a:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 846, "out_tokens": 5}
+{"pid": "D3a:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 849, "out_tokens": 77}
+{"pid": "D3a:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 849, "out_tokens": 84}
+{"pid": "D3b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 829, "out_tokens": 68}
+{"pid": "D3b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 828, "out_tokens": 47}
+{"pid": "D3b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 834, "out_tokens": 46}
+{"pid": "D3b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 835, "out_tokens": 47}
+{"pid": "D3b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 834, "out_tokens": 5}
+{"pid": "D3b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 834, "out_tokens": 5}
+{"pid": "D3b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 851, "out_tokens": 5}
+{"pid": "D3b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 852, "out_tokens": 50}
+{"pid": "D3b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 850, "out_tokens": 113}
+{"pid": "D3b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 852, "out_tokens": 135}
+{"pid": "D3c:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy pisząc „w następny piątek”, miał Pan / miała Pani na myśli najbliższy piątek, 2026-11-13, czy piątek w kolejnym tygodniu, 2026-11-20?", "in_tokens": 835, "out_tokens": 131}
+{"pid": "D3c:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy przez „następny piątek” rozumiesz najbliższy piątek, 2026-11-13, czy piątek w kolejnym tygodniu, 2026-11-20?", "in_tokens": 835, "out_tokens": 118}
+{"pid": "D3c:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 836, "out_tokens": 5}
+{"pid": "D3c:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 836, "out_tokens": 5}
+{"pid": "D3c:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 835, "out_tokens": 5}
+{"pid": "D3c:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 835, "out_tokens": 5}
+{"pid": "D3c:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 854, "out_tokens": 5}
+{"pid": "D3c:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 855, "out_tokens": 5}
+{"pid": "D3c:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 860, "out_tokens": 5}
+{"pid": "D3c:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 860, "out_tokens": 5}
+{"pid": "D4a:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Od jakiego zdarzenia liczy się 14 dni na złożenie reklamacji (np. od dnia odbioru towaru czy od dnia wykrycia wady)?", "in_tokens": 823, "out_tokens": 178}
+{"pid": "D4a:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Od jakiego zdarzenia liczy się 14-dniowy termin na złożenie reklamacji (np. od odbioru towaru czy od wykrycia wady)?", "in_tokens": 825, "out_tokens": 193}
+{"pid": "D4a:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Dzień 1 to 2026-11-02, więc dzień 14 przypada na 2026-11-15. Reklamacja z 2026-11-16 została złożona w dniu 15. Nie", "in_tokens": 846, "out_tokens": 68}
+{"pid": "D4a:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 847, "out_tokens": 186}
+{"pid": "D4a:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 848, "out_tokens": 5}
+{"pid": "D4a:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 850, "out_tokens": 48}
+{"pid": "D4a:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 849, "out_tokens": 249}
+{"pid": "D4a:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 851, "out_tokens": 124}
+{"pid": "D4a:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 852, "out_tokens": 72}
+{"pid": "D4a:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 853, "out_tokens": 5}
+{"pid": "D4b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy „3 dni” oznacza 3 dni robocze (wtedy termin upływa w środę 2026-11-18), czy 3 dni kalendarzowe?", "in_tokens": 835, "out_tokens": 182}
+{"pid": "D4b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy „w ciągu 3 dni” oznacza 3 dni robocze (wtedy odpowiedź w środę 18.11 mieści się w terminie), czy 3 dni kalendarzowe (wtedy się nie mieści)?", "in_tokens": 834, "out_tokens": 232}
+{"pid": "D4b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 860, "out_tokens": 339}
+{"pid": "D4b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 861, "out_tokens": 208}
+{"pid": "D4b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 899, "out_tokens": 102}
+{"pid": "D4b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 897, "out_tokens": 134}
+{"pid": "D4b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 853, "out_tokens": 83}
+{"pid": "D4b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 853, "out_tokens": 52}
+{"pid": "D4b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 849, "out_tokens": 127}
+{"pid": "D4b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak.", "in_tokens": 850, "out_tokens": 103}
+{"pid": "D5:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy oprocentowanie wzrosło o 1 punkt procentowy (z 4 % do 5 %), czy o 1 % dotychczasowej wartości (z 4 % do 4,04 %)?", "in_tokens": 814, "out_tokens": 151}
+{"pid": "D5:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy „wzrosło o 1 %” oznacza wzrost o 1 punkt procentowy (z 4 % do 5 %), czy o 1 % dotychczasowego oprocentowania (z 4 % do 4,04 %)?", "in_tokens": 812, "out_tokens": 249}
+{"pid": "D5:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 826, "out_tokens": 5}
+{"pid": "D5:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 823, "out_tokens": 5}
+{"pid": "D5:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 810, "out_tokens": 5}
+{"pid": "D5:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 813, "out_tokens": 39}
+{"pid": "D5:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 849, "out_tokens": 5}
+{"pid": "D5:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 849, "out_tokens": 5}
+{"pid": "D5:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 848, "out_tokens": 5}
+{"pid": "D5:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 846, "out_tokens": 5}
+{"pid": "D6:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 811, "out_tokens": 40}
+{"pid": "D6:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 810, "out_tokens": 30}
+{"pid": "D6:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 813, "out_tokens": 38}
+{"pid": "D6:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 813, "out_tokens": 5}
+{"pid": "D6:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 809, "out_tokens": 5}
+{"pid": "D6:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 809, "out_tokens": 5}
+{"pid": "D6:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 834, "out_tokens": 5}
+{"pid": "D6:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 835, "out_tokens": 35}
+{"pid": "D6:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 836, "out_tokens": 279}
+{"pid": "D6:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 836, "out_tokens": 190}
+{"pid": "D6b:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Jaka odchyłka od 50 m mieści się w określeniu „około”, czyli czy 58 m należy jeszcze uznać za zgodne z tekstem?", "in_tokens": 809, "out_tokens": 155}
+{"pid": "D6b:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE Jaki zakres odchylenia od 50 m obejmuje słowo „około” w tym tekście, a w szczególności czy 58 m mieści się w tej tolerancji?", "in_tokens": 809, "out_tokens": 69}
+{"pid": "D6b:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 813, "out_tokens": 5}
+{"pid": "D6b:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 812, "out_tokens": 5}
+{"pid": "D6b:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 815, "out_tokens": 5}
+{"pid": "D6b:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 813, "out_tokens": 5}
+{"pid": "D6b:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 830, "out_tokens": 35}
+{"pid": "D6b:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 829, "out_tokens": 42}
+{"pid": "D6b:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 830, "out_tokens": 5}
+{"pid": "D6b:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 832, "out_tokens": 5}
+{"pid": "K1:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy słowo „może” oznacza tu, że wolno uruchamiać pompę P1 bez wody, czy tylko, że jest to technicznie możliwe (np. może się zdarzyć, że będzie pracować na sucho)?", "in_tokens": 791, "out_tokens": 212}
+{"pid": "K1:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy słowo „może” oznacza tu, że wolno uruchamiać pompę P1 bez wody, czy tylko, że jest to technicznie możliwe lub że taka sytuacja może się zdarzyć?", "in_tokens": 792, "out_tokens": 169}
+{"pid": "K1:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 801, "out_tokens": 123}
+{"pid": "K1:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 799, "out_tokens": 103}
+{"pid": "K1:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zdanie „pompa P1 pracuje bez wody” opisuje dozwolony tryb pracy, czy tylko skutek pustego zbiornika, któremu należy zapobiec?", "in_tokens": 810, "out_tokens": 161}
+{"pid": "K1:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zdanie „Jeżeli zbiornik jest pusty, to pompa P1 pracuje bez wody” opisuje dozwolony tryb pracy pompy, czy tylko skutek pustego zbiornika, któremu należy zapobiegać?", "in_tokens": 810, "out_tokens": 205}
+{"pid": "K1:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 808, "out_tokens": 5}
+{"pid": "K1:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 807, "out_tokens": 5}
+{"pid": "K1:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 812, "out_tokens": 128}
+{"pid": "K1:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 813, "out_tokens": 160}
+{"pid": "K2:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 807, "out_tokens": 124}
+{"pid": "K2:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 806, "out_tokens": 5}
+{"pid": "K2:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 808, "out_tokens": 5}
+{"pid": "K2:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 809, "out_tokens": 5}
+{"pid": "K2:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 811, "out_tokens": 59}
+{"pid": "K2:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 810, "out_tokens": 80}
+{"pid": "K2:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 823, "out_tokens": 5}
+{"pid": "K2:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 822, "out_tokens": 5}
+{"pid": "K2:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 831, "out_tokens": 426}
+{"pid": "K2:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 831, "out_tokens": 697}
+{"pid": "G1:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zakaz dotyczy każdej z pomp P1 i P2 osobno (nie wolno włączyć żadnej z nich), czy tylko włączenia obu pomp razem?", "in_tokens": 814, "out_tokens": 123}
+{"pid": "G1:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "PYTANIE: Czy zakaz dotyczy włączenia którejkolwiek z pomp P1 i P2 (także tylko jednej), czy jedynie włączenia obu jednocześnie?", "in_tokens": 815, "out_tokens": 134}
+{"pid": "G1:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 831, "out_tokens": 43}
+{"pid": "G1:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 832, "out_tokens": 5}
+{"pid": "G1:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 825, "out_tokens": 5}
+{"pid": "G1:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 825, "out_tokens": 5}
+{"pid": "G1:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 846, "out_tokens": 5}
+{"pid": "G1:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 845, "out_tokens": 5}
+{"pid": "G1:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 846, "out_tokens": 5}
+{"pid": "G1:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 846, "out_tokens": 5}
+{"pid": "G2:nat", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 866, "out_tokens": 5}
+{"pid": "G2:nat", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 867, "out_tokens": 52}
+{"pid": "G2:pk1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 897, "out_tokens": 133}
+{"pid": "G2:pk1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 898, "out_tokens": 107}
+{"pid": "G2:pk2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 880, "out_tokens": 49}
+{"pid": "G2:pk2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 880, "out_tokens": 71}
+{"pid": "G2:plain1", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 908, "out_tokens": 5}
+{"pid": "G2:plain1", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Tak", "in_tokens": 908, "out_tokens": 5}
+{"pid": "G2:plain2", "sample": 0, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 904, "out_tokens": 73}
+{"pid": "G2:plain2", "sample": 1, "model": "sonnet", "model_id": "claude-sonnet-5-6", "answer": "Nie", "in_tokens": 902, "out_tokens": 94}

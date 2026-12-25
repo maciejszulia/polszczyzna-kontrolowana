@@ -114,8 +114,9 @@ bo tekst agenta ma 1 odczytanie `[relacja: autor, 2026-11-13]`.
 
 ### Czy PK oszczędza tokeny
 
-Wynik pomiaru: przy zleceniu niejednoznacznym PK oszczędza tokeny. Przy zleceniu o 1 odczytaniu
-PK kosztuje tokeny.
+Wynik pomiaru: tekst w PK oszczędza tokeny wobec zdania niejednoznacznego. Oszczędność daje
+dopisana informacja, a nie reguły PK: patrz sekcja „Reguły PK czy dopisana informacja”.
+Przy zleceniu o 1 odczytaniu PK kosztuje tokeny.
 
 Pomiar używa 44 par zdań z pracy badawczej (`data/items.csv`). Zdanie zwykłe ma 2 odczytania.
 Zdanie PK ma 1 odczytanie. Model dostaje tekst i sytuację, w której 2 odczytania dają różne
@@ -154,6 +155,47 @@ python scripts/field_note.py --day 2026-11-13
 ```
 
 <!-- field-note:end -->
+
+### Reguły PK czy dopisana informacja
+
+Wynik pomiaru: zwykłe zdanie z dopisanym odczytaniem daje co najmniej tak dobry wynik jak zdanie w PK.
+Pomiar nie pokazuje przewagi reguł PK.
+
+Zdanie w PK różni się od zdania zwykłego 2 cechami. Zdanie w PK zawiera informację, której brakuje
+w zdaniu zwykłym. Zdanie w PK stosuje reguły PK. Pomiar z 2026-11-13 nie rozdziela tych 2 cech.
+Pomiar z 2026-12-25 dodaje trzecią wersję: zdanie zwykłe z dopisanym odczytaniem.
+Przykład: „Wymień filtr. (Chodzi o to: każdy filtr.)”.
+
+| Model | Tekst | Decyzja zgodna z intencją | Pytanie zwrotne | Decyzja niezgodna | Tokeny do poprawnej decyzji |
+|---|---|---|---|---|---|
+| Haiku | zwykła polszczyzna | 32 % | 36 % | 32 % | 1677 |
+| Haiku | zwykła polszczyzna z dopisanym odczytaniem | 84 % | 3 % | 12 % | 1136 |
+| Haiku | PK | 76 % | 6 % | 18 % | 1164 |
+| Sonnet | zwykła polszczyzna | 14 % | 73 % | 14 % | 1752 |
+| Sonnet | zwykła polszczyzna z dopisanym odczytaniem | 97 % | 3 % | 0 % | 932 |
+| Sonnet | PK | 93 % | 6 % | 1 % | 965 |
+
+Źródło tabeli: `[pomiar: scripts/token_trial.py, 2026-12-25]`; 176 odpowiedzi na wiersz;
+modele `claude-haiku-5-5` i `claude-sonnet-5-6`.
+
+- PK minus wersja z dopiskiem, decyzje zgodne z intencją: −8,5 punktu procentowego (Haiku) i −4,5 punktu
+  procentowego (Sonnet). Przedział ufności 95 %: od −17,0 do −0,6 (Haiku) i od −10,2 do 0,6 (Sonnet)
+  `[obliczenie: bootstrap po 44 zdaniach]`.
+- Dopisek obniża koszt do poprawnej decyzji o 32 % (Haiku) i o 47 % (Sonnet). PK obniża koszt
+  o 31 % (Haiku) i o 45 % (Sonnet) `[obliczenie: tabela]`.
+- Dopisek nazywa wprost różnicę między 2 odczytaniami. Pytanie w pomiarze dotyczy tej samej różnicy.
+  Pomiar sprzyja więc wersji z dopiskiem.
+- Dopisek i zdanie w PK nie zawsze mają tę samą treść. W pozycjach D3b i D3c tylko zdanie w PK podaje datę.
+- Autor dopisku zna 2 odczytania zdania. Pomiar nie sprawdza, czy reguły PK pomagają autorowi
+  znaleźć zdanie o 2 odczytaniach.
+- Wynik PK dla modelu Haiku spadł z 86 % (2026-11-13) do 76 % (2026-12-25). Zapis z 2026-11-13 nie podaje
+  wersji modelu, więc przyczyna spadku jest nieznana.
+
+Odtworzenie pomiaru:
+
+```sh
+python scripts/token_trial.py haiku --run 20261225 && python scripts/token_trial.py sonnet --run 20261225
+```
 
 ## Źródła
 
